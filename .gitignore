@@ -1,0 +1,10 @@
+testResults.xml
+coverage.xml
+*.nupkg
+out/
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
